@@ -1,6 +1,5 @@
-# almalinux is exactly same as Redhat image, but completely free
+# almalinux is exactly same as Redhatimage, but completely free
 FROM almalinux:9
 LABEL COURSE="Docker" \
       TRAINER="Sivakumar" \
-      DURATION="10HRS" \
-      AUTHOR="joindevops" 
+      DURATION="10HRS"
